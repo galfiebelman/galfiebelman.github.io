@@ -96,6 +96,10 @@ html {
     padding: 15px;
 }
 
+/* Normal paragraph gap between the two bio paragraphs */
+.toppart-table tr:nth-child(2) > td { padding-bottom: 0; }
+.toppart-table tr:nth-child(3) > td { padding-top: 0; }
+
 /* Profile image - circular with shadow and hover effect */
 .toppart-table img {
     border-radius: 50%;
